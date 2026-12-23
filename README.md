@@ -1,5 +1,8 @@
 # 运行 — macOS 版"运行"对话框
 
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 Windows 风格 Run 对话框的 macOS 实现：无边框浮动窗口，全局快捷键 **⌥R** 呼出，
 输入路径/命令即可运行，支持历史记录下拉、浏览选择文件等。
 
@@ -42,3 +45,8 @@ bash build.sh
 - 历史记录保存在 `~/Library/Preferences/com.local.run.plist`（键 `runHistory`）
 - 调试日志写到 `/tmp/run_debug.log`
 - 环境变量 `RUN_SHOW=1` 启动时直接显示窗口（调试用）
+
+## 许可证
+
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE) 许可协议（SPDX: `LicenseRef-MITNC-1.0`）。
+
